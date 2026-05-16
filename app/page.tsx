@@ -180,6 +180,61 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── About the Creator ── */}
+      <section className="py-28 bg-white dark:bg-[#1d1b1a]">
+        <div className="max-w-[1440px] mx-auto px-5 md:px-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#5340db] dark:text-[#c6c0ff] mb-4">Crafted By</p>
+              <h2 className="text-[#1b1c1c] dark:text-white mb-6" style={{ fontFamily: "var(--font-playfair), serif", fontSize: "36px", fontWeight: 600 }}>
+                Sachin Rana
+              </h2>
+              <p className="text-lg text-[#747878] dark:text-[#868381] leading-relaxed mb-6 max-w-lg">
+                A full-stack developer passionate about building premium digital experiences. This luxury editorial e-commerce platform showcases proficiency in modern web technologies, with a focus on performance, accessibility, and meticulous attention to detail.
+              </p>
+              <div className="space-y-3 mb-8">
+                <div className="flex items-center gap-3">
+                  <span className="text-[11px] font-bold tracking-widest uppercase text-[#1b1c1c] dark:text-white">Phone:</span>
+                  <a href="tel:+918521235575" className="text-[#5340db] hover:opacity-70 transition-opacity">
+                    +91 8521 235 575
+                  </a>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="text-[11px] font-bold tracking-widest uppercase text-[#1b1c1c] dark:text-white">Based In:</span>
+                  <span className="text-[#747878] dark:text-[#868381]">India</span>
+                </div>
+              </div>
+              <Link href="/contact" className="inline-flex items-center gap-2 bg-[#1b1c1c] dark:bg-white text-white dark:text-[#1b1c1c] px-8 py-4 rounded-lg text-[11px] font-bold tracking-[0.15em] uppercase hover:bg-[#5340db] dark:hover:bg-[#5340db] dark:hover:text-white transition-colors duration-300">
+                Get In Touch →
+              </Link>
+            </div>
+            <div className="space-y-4">
+              <div className="bg-gradient-to-br from-[#5340db] to-[#3d22c6] rounded-xl p-8 text-white space-y-4">
+                <h3 className="text-lg font-semibold" style={{ fontFamily: "var(--font-playfair), serif" }}>Tech Stack</h3>
+                <div className="grid grid-cols-2 gap-3 text-sm">
+                  {[
+                    "Next.js 16",
+                    "TypeScript",
+                    "Tailwind v4",
+                    "Zustand",
+                    "DummyJSON API",
+                    "React 19",
+                  ].map((tech) => (
+                    <div key={tech} className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-white/60 rounded-full" />
+                      <span>{tech}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+              <p className="text-sm text-[#747878] dark:text-[#868381]">
+                <span className="font-semibold text-[#1b1c1c] dark:text-white">Project highlights:</span> Real-time product filtering, persistent cart/wishlist state, dark/light mode toggle, responsive design, optimized image loading, and comprehensive TypeScript type safety.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── Brand Values ── */}
       <section className="py-20 bg-[#1b1c1c] dark:bg-[#0d0d0d]">
         <div className="max-w-[1440px] mx-auto px-5 md:px-16 grid grid-cols-1 md:grid-cols-3 gap-10 text-center">

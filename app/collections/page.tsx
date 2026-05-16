@@ -169,7 +169,17 @@ function CollectionsContent() {
 
           {/* Grid */}
           <div className="flex-1">
-            {filtered.length === 0 ? (
+            {loading ? (
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12">
+                {Array.from({ length: 6 }).map((_, i) => (
+                  <div key={i} className="animate-pulse space-y-3">
+                    <div className="bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded-xl aspect-3/4" />
+                    <div className="h-3 bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded w-3/4" />
+                    <div className="h-3 bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded w-1/3" />
+                  </div>
+                ))}
+              </div>
+            ) : filtered.length === 0 ? (
               <div className="flex flex-col items-center justify-center h-64 gap-4">
                 <p className="text-[#747878] dark:text-[#868381] text-lg font-display">No products found</p>
                 <button
@@ -178,16 +188,6 @@ function CollectionsContent() {
                 >
                   Clear Filters
                 </button>
-              </div>
-            ) : loading ? (
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12">
-                {Array.from({ length: 6 }).map((_, i) => (
-                  <div key={i} className="animate-pulse space-y-3">
-                    <div className="bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded-xl aspect-[3/4]" />
-                    <div className="h-3 bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded w-3/4" />
-                    <div className="h-3 bg-[#e4e2e2] dark:bg-[#2a2a2a] rounded w-1/3" />
-                  </div>
-                ))}
               </div>
             ) : (
               <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12">

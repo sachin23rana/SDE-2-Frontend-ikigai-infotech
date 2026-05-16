@@ -12,6 +12,7 @@ A high-fidelity luxury fashion e-commerce storefront built with **Next.js 16**, 
 - **Persistent Cart** — Slide-in cart drawer with quantity management; state survives page refresh via `localStorage`
 - **Wishlist** — Toggle any product; count badge shown in the navbar
 - **Search** — Full-text search across all fetched products
+- **Contact Us** — Contact form that submits to a dummy API; includes founder contact info and FAQ
 - **Checkout & Order Confirmation** — Multi-step checkout form with a confirmation screen
 - **Account** — Order history page (mock data)
 - **Dark / Light Mode** — Manual toggle persisted to `localStorage`; implemented with Tailwind v4's `@custom-variant` directive so it is fully independent of the OS system preference
@@ -42,6 +43,7 @@ A high-fidelity luxury fashion e-commerce storefront built with **Next.js 16**, 
 │   ├── collections/page.tsx    # Filterable product grid
 │   ├── products/[id]/page.tsx  # Dynamic product detail
 │   ├── search/page.tsx         # Search results
+│   ├── contact/page.tsx        # Contact form + founder info + FAQ
 │   ├── checkout/page.tsx       # Checkout form
 │   ├── order-confirmation/     # Post-purchase screen
 │   └── account/page.tsx        # Order history
