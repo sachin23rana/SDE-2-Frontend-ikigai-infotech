@@ -190,7 +190,7 @@ export default function HomePage() {
                 Sachin Rana
               </h2>
               <p className="text-lg text-[#747878] dark:text-[#868381] leading-relaxed mb-6 max-w-lg">
-                A full-stack developer passionate about building premium digital experiences. This luxury editorial e-commerce platform showcases proficiency in modern web technologies, with a focus on performance, accessibility, and meticulous attention to detail.
+                A front-end developer passionate about building premium digital experiences. This luxury editorial e-commerce platform showcases proficiency in modern web technologies, with a focus on performance, accessibility, and meticulous attention to detail.
               </p>
               <div className="space-y-3 mb-8">
                 <div className="flex items-center gap-3">
